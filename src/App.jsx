@@ -83,10 +83,10 @@ function Links() {
         </div>
       </Button>
       <nav className="flex items-center justify-between w-full pt-2 pl-4 pr-4">
-        <Svg icon="github" href="https://github.com/lazykeys"/>
-        <Svg icon="itch" href="https://lazykeys.itch.io/"/>
-        <Svg icon="linkedin" href="https://www.linkedin.com/in/jaggerwalraven/"/>
-        <Svg icon="email" href="mailto:jaggerwalraven@gmail.com"/>
+        <Svg icon="github" href="https://github.com/lazykeys" alt="Jagger's Github Profile"/>
+        <Svg icon="itch" href="https://lazykeys.itch.io/" alt="Jagger's itch.io Profile"/>
+        <Svg icon="linkedin" href="https://www.linkedin.com/in/jaggerwalraven/" alt="Jagger's LinkedIn Profile"/>
+        <Svg icon="email" href="mailto:jaggerwalraven@gmail.com" alt="Jagger's Email Link"/>
       </nav>
     </div>
   )
