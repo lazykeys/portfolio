@@ -1,4 +1,4 @@
-export function Svg({ icon, href, alt, ...props})
+export function Svg({ icon, href, alt = "", ...props})
 {
     return <a href={href} className="group">{getIcon(icon, alt)}</a>
 }

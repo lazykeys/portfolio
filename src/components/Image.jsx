@@ -11,11 +11,12 @@ import diggyDogThumbnail from "/src/assets/images/project_thumbnails/diggy_dog_t
 import toiletTimeTravelerThumbnail from "/src/assets/images/project_thumbnails/toilet_time_traveler_thumb.webp";
 import lazyLaunchIcon from "/src/assets/images/lazylaunch.webp";
 
-export function Image({ variant = null, src, className, ...props }) {
+export function Image({ variant = null, src, alt = "", className, ...props }) {
     return (
         <img 
             {...props}
-            src={getImageSource(src)} 
+            src={getImageSource(src)}
+            alt={alt}
             className={twMerge(
                 getVariantStyles(variant),
                  className
